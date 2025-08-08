@@ -352,6 +352,5 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-** Risk Disclaimer**: This is experimental DeFi software. Users should understand the risks involved in smart contract interactions and yield farming. Never deposit more than you can afford to lose. Always conduct thorough due diligence before participating.
 
 ** Security Notice**: While this contract has been designed with security best practices, it has not undergone a formal audit. Users should be aware of smart contract risks including but not limited to: bugs, economic attacks, and protocol changes.
